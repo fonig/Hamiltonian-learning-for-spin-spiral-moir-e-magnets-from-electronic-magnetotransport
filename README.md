@@ -24,6 +24,7 @@ Trained_models/
 Main_training_script.ipynb                   model, one training, fidelities, prediction plots, saving the model
 Load_trained_model.ipynb                     loads a trained model and reproduces its predictions without retraining
 Fidelity_vs_J_test.ipynb                     fidelities as a function of J_test (Fig. 4E)
+conductance.py                               conductance dataset calculation 
 ```
 
 ## Data format
@@ -80,3 +81,6 @@ Trains models at J_train = 0.2 and J_train = 1.0 and tests them on conductance m
 - **Settings:** `J_TRAIN_VALUES`, `J_TEST_VALUES`, `N_TRAININGS` (independent trainings per J_train), `ETA_TEST_J` (test noise level), `N_AVG` (test-noise realizations).
 - **Output:** The mean fidelities versus J_test.
 - **Settings used for Fig. 4E:** `N_TRAININGS = 60`, `N_AVG = 10`, `ETA_TEST_J = 0.05`. For each trained model the predictions are averaged over the `N_AVG` test-noise realizations and then the fidelities are averaged over the trainings.
+
+### conductance.py
+Script for calculating conductance dataset. ParallelSlurm was used to run parallel simulations on Aalto University's Triton HPC cluster.
